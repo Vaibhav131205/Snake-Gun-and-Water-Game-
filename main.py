@@ -24,13 +24,13 @@ else:
     if(computer == -1 and you == 1):
         print("You Win!")
     elif(computer == -1 and you == 0):
-        print("You Loose!")
+        print("You Lose!")
     elif(computer == 0 and you == -1):
         print("You Win!")
     elif(computer == 0 and you == 1):
-        print("You Loose!")
+        print("You Lose!")
     elif(computer == 1 and you == -1):
-        print("You Loose!")
+        print("You Lose!")
     elif(computer == 1 and you == 0):
         print("You Win!")
 
